@@ -44,9 +44,9 @@ public class VentanaReportes extends JFrame {
     private final JTextArea areaReporte;
 
     /**
-     * Crea la ventana de reportes.
+     * Crea la ventana de reportes e inicializa su vista con el reporte general.
      *
-     * @param cooperativa cooperativa de la que se generan los reportes
+     * @param cooperativa instancia de la cooperativa a consultar
      */
     public VentanaReportes(Cooperativa cooperativa) {
         this.gestorReportes = new GestorReportes(cooperativa);
